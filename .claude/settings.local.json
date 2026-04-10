@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn help:effective-pom -N)",
+      "Bash(mvn validate:*)"
+    ]
+  }
+}
